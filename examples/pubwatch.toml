@@ -1,0 +1,16 @@
+# pubwatch configuration. Find ids with:  pubwatch find "Name"
+
+[settings]
+title = "New papers from people I follow"
+lookback_days = 120            # publication dates to look back; the state file stops repeats
+# api_key = "..."              # optional; or set OPENALEX_API_KEY
+# link = "https://example.org/feed.xml"
+
+[[person]]
+name = "Yoshua Bengio"
+openalex = ["A5086198262"]     # several ids when OpenAlex split one person
+
+# Someone known by ORCID instead:
+# [[person]]
+# name = "Full Name"
+# orcid = "0000-0000-0000-0000"

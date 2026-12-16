@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 (unreleased)
+## 0.1.0 (2026-12-16)
 
 - First release: `pubwatch check` (Markdown, RSS, JSON; state file so each paper is shown once) and `pubwatch find` to look up OpenAlex author ids.
 - Merges preprints with their published versions and papers shared by several followed people; links open-access PDFs.
